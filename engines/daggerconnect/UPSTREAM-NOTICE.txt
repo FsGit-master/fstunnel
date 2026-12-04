@@ -1,0 +1,20 @@
+Transport engine provenance and verification notice
+
+Input archive: DaggerConnect-5.0.0.zip, supplied by the user.
+Bundled upstream project URL referenced by the supplied installer:
+https://github.com/itsFLoKi/daggerConnect
+
+The supplied archive contains a wrapper and an embedded core. The wrapper's
+SHA-256 and the embedded core's SHA-256 are pinned in the FsTunnel validation
+script. The compatibility runtime is checked against its supplied manifest.
+
+The supplied install.sh contains third-party patch branding in its original
+form, and the wrapper contains owner-supplied display metadata. Those labels
+are not independent proof of an official upstream release or build date. The
+bundle did not include a separate license file or signed upstream release
+attestation. This integration therefore records the supplied provenance and
+does not claim an independent security audit or official-source verification.
+
+The upstream project attribution is retained here. The engine is exposed to
+operators only through the normal FsTunnel transport workflow; no standalone
+upstream menu is invoked.

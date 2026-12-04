@@ -1,0 +1,18 @@
+IP Spoof engine component
+
+Upstream project: AminMGMT/BackPack
+Source: https://github.com/AminMGMT/BackPack
+Release used: v2.0.0
+Release asset: https://github.com/AminMGMT/BackPack/releases/download/v2.0.0/backpack_linux_amd64.tar.gz
+Published SHA-256: 6e38749a1d749cbf11eb293457ddc94142a96659350acf6047fc7ef44a6115d3
+License: GNU Affero General Public License v3.0 (AGPL-3.0)
+License text: https://github.com/AminMGMT/BackPack/blob/v2.0.0/LICENSE
+
+FsTunnel does not bundle or modify the upstream executable and does not run
+its installer or management UI. The IP Spoof module downloads the standalone
+release asset on first use, verifies the SHA-256 digest above, renames the
+executable locally, and invokes only its config-driven Layer-3 tunnel engine.
+The FsTunnel wizard, config storage, systemd units, logs, status and lifecycle
+are managed separately under FsTunnel paths. The setup-link encoder uses an
+FsTunnel-specific URI scheme and a compact JSON payload layout compatible with
+the published v1 field model; it is decoded only by the FsTunnel module.

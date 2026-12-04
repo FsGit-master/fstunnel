@@ -1,0 +1,16 @@
+FsTunnel uses EZTunnel as a separately installed, unmodified transport engine.
+
+Upstream project: https://github.com/B3hnamR/EZTunnel
+Pinned release: v0.12.0
+Release tag: v0.12.0 (published 2026-11-20)
+Linux x86_64 release asset: eztunnel-linux-x86_64.tar.gz
+License: GNU Affero General Public License v3.0 only (AGPL-3.0-only)
+Source: https://github.com/B3hnamR/EZTunnel/tree/v0.12.0
+
+The executable is not included in FsTunnel archives. It is downloaded on demand from the pinned upstream release. The official SHA256SUMS manifest is downloaded from that release; the exact x86_64 archive checksum, ELF architecture, and reported version are checked before atomic installation. No upstream source code or executable is modified by FsTunnel.
+
+FsTunnel 1.1.43 integrates EZTunnel v0.12.0, including transport-specific resource presets and adaptive connection-pool support. The preset is selected per tunnel and must match on both peers. FsTunnel applies additional RAM-aware ceilings when rebalancing saved configurations.
+
+FsTunnel 1.1.44 also applies shared systemd soft-memory thresholds and CPU/IO weights to active managed services; this does not modify the upstream EZTunnel executable or its source.
+
+FsTunnel 1.1.45: Parallax Packet and FEC-UDP now default to the upstream `streaming` preset for newly created tunnels (the operator may choose another preset). The FsTunnel menu also exposes the upstream reversible `eztunnel optimize` preview/apply/undo workflow. No EZTunnel source or executable is modified.

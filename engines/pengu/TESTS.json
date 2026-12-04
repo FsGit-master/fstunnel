@@ -1,0 +1,4052 @@
+{
+  "passed": true,
+  "core_version": "6.2.1",
+  "installer_version": "5.4.0",
+  "architecture": "linux-amd64",
+  "core_sha256": "b58e38316553b2fb06bbaeab050f07505e2aa93c563008b4665a6b34e77537f3",
+  "changed_bytes": 49,
+  "patch_regions": 7,
+  "official_inputs": [
+    {
+      "side": "iran",
+      "sha256": "a8b707d862b02ccd528ce11f191249c6062898f31319525da268b1a08533fde5",
+      "size": 13046136,
+      "installer_version": "5.4.0"
+    },
+    {
+      "side": "foreign",
+      "sha256": "a8b707d862b02ccd528ce11f191249c6062898f31319525da268b1a08533fde5",
+      "size": 13046136,
+      "installer_version": "5.4.0"
+    }
+  ],
+  "accepted_payload_and_control_cases": 29,
+  "cases": {
+    "tls-direct": {
+      "core_sha256": "b58e38316553b2fb06bbaeab050f07505e2aa93c563008b4665a6b34e77537f3",
+      "mode": "tls",
+      "l4_reverse_forward": false,
+      "l4_direct_forward": true,
+      "udp_tested": false,
+      "expected_failure": false,
+      "expected_later_failure": false,
+      "wrong_psk": false,
+      "license_section_present": false,
+      "license_key_if_present": "synthetic unregistered audit key",
+      "isolated_network": true,
+      "cached_ip_lookup_fixture": false,
+      "started_utc": "2026-11-22T12:20:58Z",
+      "checks": [
+        {
+          "cycle": 0,
+          "elapsed_seconds": 1.595,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 1,
+          "elapsed_seconds": 7.918,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        }
+      ],
+      "connected": true,
+      "status": "pass",
+      "remaining_namespaces": [],
+      "finished_utc": "2026-11-22T12:21:21Z",
+      "runner_exit": 0,
+      "license_guard_error_seen": false
+    },
+    "wss-direct": {
+      "core_sha256": "b58e38316553b2fb06bbaeab050f07505e2aa93c563008b4665a6b34e77537f3",
+      "mode": "wss",
+      "l4_reverse_forward": false,
+      "l4_direct_forward": true,
+      "udp_tested": false,
+      "expected_failure": false,
+      "expected_later_failure": false,
+      "wrong_psk": false,
+      "license_section_present": false,
+      "license_key_if_present": "synthetic unregistered audit key",
+      "isolated_network": true,
+      "cached_ip_lookup_fixture": false,
+      "started_utc": "2026-11-22T12:21:23Z",
+      "checks": [
+        {
+          "cycle": 0,
+          "elapsed_seconds": 2.387,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 1,
+          "elapsed_seconds": 9.497,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        }
+      ],
+      "connected": true,
+      "status": "pass",
+      "remaining_namespaces": [],
+      "finished_utc": "2026-11-22T12:21:47Z",
+      "runner_exit": 0,
+      "license_guard_error_seen": false
+    },
+    "xhttps-direct": {
+      "core_sha256": "b58e38316553b2fb06bbaeab050f07505e2aa93c563008b4665a6b34e77537f3",
+      "mode": "xhttps",
+      "l4_reverse_forward": false,
+      "l4_direct_forward": true,
+      "udp_tested": false,
+      "expected_failure": false,
+      "expected_later_failure": false,
+      "wrong_psk": false,
+      "license_section_present": false,
+      "license_key_if_present": "synthetic unregistered audit key",
+      "isolated_network": true,
+      "cached_ip_lookup_fixture": false,
+      "started_utc": "2026-11-22T12:21:48Z",
+      "checks": [
+        {
+          "cycle": 0,
+          "elapsed_seconds": 1.237,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 1,
+          "elapsed_seconds": 7.958,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        }
+      ],
+      "connected": true,
+      "status": "pass",
+      "remaining_namespaces": [],
+      "finished_utc": "2026-11-22T12:22:11Z",
+      "runner_exit": 0,
+      "license_guard_error_seen": false
+    },
+    "xhttp-direct": {
+      "core_sha256": "b58e38316553b2fb06bbaeab050f07505e2aa93c563008b4665a6b34e77537f3",
+      "mode": "xhttp",
+      "l4_reverse_forward": false,
+      "l4_direct_forward": true,
+      "udp_tested": false,
+      "expected_failure": false,
+      "expected_later_failure": false,
+      "wrong_psk": false,
+      "license_section_present": false,
+      "license_key_if_present": "synthetic unregistered audit key",
+      "isolated_network": true,
+      "cached_ip_lookup_fixture": false,
+      "started_utc": "2026-11-22T12:22:15Z",
+      "checks": [
+        {
+          "cycle": 0,
+          "elapsed_seconds": 2.935,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 1,
+          "elapsed_seconds": 9.732,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        }
+      ],
+      "connected": true,
+      "status": "pass",
+      "remaining_namespaces": [],
+      "finished_utc": "2026-11-22T12:22:38Z",
+      "runner_exit": 0,
+      "license_guard_error_seen": false
+    },
+    "tcpfwd-direct": {
+      "core_sha256": "b58e38316553b2fb06bbaeab050f07505e2aa93c563008b4665a6b34e77537f3",
+      "mode": "tcpfwd",
+      "l4_reverse_forward": false,
+      "l4_direct_forward": true,
+      "udp_tested": false,
+      "expected_failure": false,
+      "expected_later_failure": false,
+      "wrong_psk": false,
+      "license_section_present": false,
+      "license_key_if_present": "synthetic unregistered audit key",
+      "isolated_network": true,
+      "cached_ip_lookup_fixture": false,
+      "started_utc": "2026-11-22T12:22:42Z",
+      "checks": [
+        {
+          "cycle": 0,
+          "elapsed_seconds": 1.247,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 1,
+          "elapsed_seconds": 9.36,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        }
+      ],
+      "connected": true,
+      "status": "pass",
+      "remaining_namespaces": [],
+      "finished_utc": "2026-11-22T12:22:59Z",
+      "runner_exit": 0,
+      "license_guard_error_seen": false
+    },
+    "tcpmux-direct": {
+      "core_sha256": "b58e38316553b2fb06bbaeab050f07505e2aa93c563008b4665a6b34e77537f3",
+      "mode": "tcpmux",
+      "l4_reverse_forward": false,
+      "l4_direct_forward": true,
+      "udp_tested": false,
+      "expected_failure": false,
+      "expected_later_failure": false,
+      "wrong_psk": false,
+      "license_section_present": false,
+      "license_key_if_present": "synthetic unregistered audit key",
+      "isolated_network": true,
+      "cached_ip_lookup_fixture": false,
+      "started_utc": "2026-11-22T12:23:03Z",
+      "checks": [
+        {
+          "cycle": 0,
+          "elapsed_seconds": 1.844,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 1,
+          "elapsed_seconds": 8.52,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        }
+      ],
+      "connected": true,
+      "status": "pass",
+      "remaining_namespaces": [],
+      "finished_utc": "2026-11-22T12:23:21Z",
+      "runner_exit": 0,
+      "license_guard_error_seen": false
+    },
+    "tun-tcp": {
+      "core_sha256": "b58e38316553b2fb06bbaeab050f07505e2aa93c563008b4665a6b34e77537f3",
+      "mode": "tcp",
+      "l4_reverse_forward": false,
+      "l4_direct_forward": false,
+      "udp_tested": true,
+      "expected_failure": false,
+      "expected_later_failure": false,
+      "wrong_psk": false,
+      "license_section_present": false,
+      "license_key_if_present": "synthetic unregistered audit key",
+      "isolated_network": true,
+      "cached_ip_lookup_fixture": false,
+      "started_utc": "2026-11-22T12:23:23Z",
+      "checks": [
+        {
+          "cycle": 0,
+          "elapsed_seconds": 3.268,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "forward_udp_matches": []
+        }
+      ],
+      "connected": true,
+      "status": "pass",
+      "remaining_namespaces": [],
+      "finished_utc": "2026-11-22T12:23:40Z",
+      "runner_exit": 0,
+      "license_guard_error_seen": false
+    },
+    "tun-num1": {
+      "core_sha256": "b58e38316553b2fb06bbaeab050f07505e2aa93c563008b4665a6b34e77537f3",
+      "mode": "PGprotocol-NUM1",
+      "l4_reverse_forward": false,
+      "l4_direct_forward": false,
+      "udp_tested": true,
+      "expected_failure": false,
+      "expected_later_failure": false,
+      "wrong_psk": false,
+      "license_section_present": false,
+      "license_key_if_present": "synthetic unregistered audit key",
+      "isolated_network": true,
+      "cached_ip_lookup_fixture": false,
+      "started_utc": "2026-11-22T12:24:07Z",
+      "checks": [
+        {
+          "cycle": 0,
+          "elapsed_seconds": 1.778,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 1,
+          "elapsed_seconds": 11.86,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "forward_udp_matches": []
+        }
+      ],
+      "connected": true,
+      "status": "pass",
+      "remaining_namespaces": [],
+      "finished_utc": "2026-11-22T12:24:27Z",
+      "runner_exit": 0,
+      "license_guard_error_seen": false
+    },
+    "tun-udp": {
+      "core_sha256": "b58e38316553b2fb06bbaeab050f07505e2aa93c563008b4665a6b34e77537f3",
+      "mode": "udp",
+      "l4_reverse_forward": false,
+      "l4_direct_forward": false,
+      "udp_tested": true,
+      "expected_failure": false,
+      "expected_later_failure": false,
+      "wrong_psk": false,
+      "license_section_present": false,
+      "license_key_if_present": "synthetic unregistered audit key",
+      "isolated_network": true,
+      "cached_ip_lookup_fixture": false,
+      "started_utc": "2026-11-22T12:24:03Z",
+      "checks": [
+        {
+          "cycle": 0,
+          "elapsed_seconds": 5.933,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 1,
+          "elapsed_seconds": 17.905,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "forward_udp_matches": []
+        }
+      ],
+      "connected": true,
+      "status": "pass",
+      "remaining_namespaces": [],
+      "finished_utc": "2026-11-22T12:24:27Z",
+      "runner_exit": 0,
+      "license_guard_error_seen": false
+    },
+    "tun-num2": {
+      "core_sha256": "b58e38316553b2fb06bbaeab050f07505e2aa93c563008b4665a6b34e77537f3",
+      "mode": "PGprotocol-NUM2",
+      "l4_reverse_forward": false,
+      "l4_direct_forward": false,
+      "udp_tested": true,
+      "expected_failure": false,
+      "expected_later_failure": false,
+      "wrong_psk": false,
+      "license_section_present": false,
+      "license_key_if_present": "synthetic unregistered audit key",
+      "isolated_network": true,
+      "cached_ip_lookup_fixture": false,
+      "started_utc": "2026-11-22T12:24:31Z",
+      "checks": [
+        {
+          "cycle": 0,
+          "elapsed_seconds": 3.283,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 1,
+          "elapsed_seconds": 14.002,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "forward_udp_matches": []
+        }
+      ],
+      "connected": true,
+      "status": "pass",
+      "remaining_namespaces": [],
+      "finished_utc": "2026-11-22T12:25:00Z",
+      "runner_exit": 0,
+      "license_guard_error_seen": false
+    },
+    "tun-num3": {
+      "core_sha256": "b58e38316553b2fb06bbaeab050f07505e2aa93c563008b4665a6b34e77537f3",
+      "mode": "PGprotocol-NUM3",
+      "l4_reverse_forward": false,
+      "l4_direct_forward": false,
+      "udp_tested": true,
+      "expected_failure": false,
+      "expected_later_failure": false,
+      "wrong_psk": false,
+      "license_section_present": false,
+      "license_key_if_present": "synthetic unregistered audit key",
+      "isolated_network": true,
+      "cached_ip_lookup_fixture": false,
+      "started_utc": "2026-11-22T12:24:31Z",
+      "checks": [
+        {
+          "cycle": 0,
+          "elapsed_seconds": 3.627,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 1,
+          "elapsed_seconds": 14.428,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "forward_udp_matches": []
+        }
+      ],
+      "connected": true,
+      "status": "pass",
+      "remaining_namespaces": [],
+      "finished_utc": "2026-11-22T12:25:00Z",
+      "runner_exit": 0,
+      "license_guard_error_seen": false
+    },
+    "tun-ssh": {
+      "core_sha256": "b58e38316553b2fb06bbaeab050f07505e2aa93c563008b4665a6b34e77537f3",
+      "mode": "ssh",
+      "l4_reverse_forward": false,
+      "l4_direct_forward": false,
+      "udp_tested": true,
+      "expected_failure": false,
+      "expected_later_failure": false,
+      "wrong_psk": false,
+      "license_section_present": false,
+      "license_key_if_present": "synthetic unregistered audit key",
+      "isolated_network": true,
+      "cached_ip_lookup_fixture": false,
+      "started_utc": "2026-11-22T12:25:03Z",
+      "checks": [
+        {
+          "cycle": 0,
+          "elapsed_seconds": 2.038,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 1,
+          "elapsed_seconds": 15.468,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "forward_udp_matches": []
+        }
+      ],
+      "connected": true,
+      "status": "pass",
+      "remaining_namespaces": [],
+      "finished_utc": "2026-11-22T12:25:23Z",
+      "runner_exit": 0,
+      "license_guard_error_seen": false
+    },
+    "tun-dns": {
+      "core_sha256": "b58e38316553b2fb06bbaeab050f07505e2aa93c563008b4665a6b34e77537f3",
+      "mode": "dns",
+      "l4_reverse_forward": false,
+      "l4_direct_forward": false,
+      "udp_tested": true,
+      "expected_failure": false,
+      "expected_later_failure": false,
+      "wrong_psk": false,
+      "license_section_present": false,
+      "license_key_if_present": "synthetic unregistered audit key",
+      "isolated_network": true,
+      "cached_ip_lookup_fixture": false,
+      "started_utc": "2026-11-22T12:29:46Z",
+      "checks": [
+        {
+          "cycle": 0,
+          "elapsed_seconds": 2.462,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 1,
+          "elapsed_seconds": 18.385,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "forward_udp_matches": []
+        }
+      ],
+      "connected": true,
+      "status": "pass",
+      "remaining_namespaces": [],
+      "finished_utc": "2026-11-22T12:30:14Z",
+      "runner_exit": 0
+    },
+    "ipx-ipip": {
+      "core_sha256": "b58e38316553b2fb06bbaeab050f07505e2aa93c563008b4665a6b34e77537f3",
+      "mode": "ipip",
+      "l4_reverse_forward": false,
+      "l4_direct_forward": false,
+      "udp_tested": true,
+      "expected_failure": false,
+      "expected_later_failure": false,
+      "wrong_psk": false,
+      "license_section_present": false,
+      "license_key_if_present": "synthetic unregistered audit key",
+      "isolated_network": true,
+      "cached_ip_lookup_fixture": false,
+      "started_utc": "2026-11-22T12:25:28Z",
+      "checks": [
+        {
+          "cycle": 0,
+          "elapsed_seconds": 2.066,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 1,
+          "elapsed_seconds": 14.285,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "forward_udp_matches": []
+        }
+      ],
+      "connected": true,
+      "status": "pass",
+      "remaining_namespaces": [],
+      "finished_utc": "2026-11-22T12:25:54Z",
+      "runner_exit": 0,
+      "license_guard_error_seen": false
+    },
+    "ipx-icmp": {
+      "core_sha256": "b58e38316553b2fb06bbaeab050f07505e2aa93c563008b4665a6b34e77537f3",
+      "mode": "icmp",
+      "l4_reverse_forward": false,
+      "l4_direct_forward": false,
+      "udp_tested": true,
+      "expected_failure": false,
+      "expected_later_failure": false,
+      "wrong_psk": false,
+      "license_section_present": false,
+      "license_key_if_present": "synthetic unregistered audit key",
+      "isolated_network": true,
+      "cached_ip_lookup_fixture": false,
+      "started_utc": "2026-11-22T12:25:28Z",
+      "checks": [
+        {
+          "cycle": 0,
+          "elapsed_seconds": 2.394,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 1,
+          "elapsed_seconds": 15.91,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "forward_udp_matches": []
+        }
+      ],
+      "connected": true,
+      "status": "pass",
+      "remaining_namespaces": [],
+      "finished_utc": "2026-11-22T12:25:56Z",
+      "runner_exit": 0,
+      "license_guard_error_seen": false
+    },
+    "ipx-ospf": {
+      "core_sha256": "b58e38316553b2fb06bbaeab050f07505e2aa93c563008b4665a6b34e77537f3",
+      "mode": "ospf",
+      "l4_reverse_forward": false,
+      "l4_direct_forward": false,
+      "udp_tested": true,
+      "expected_failure": false,
+      "expected_later_failure": false,
+      "wrong_psk": false,
+      "license_section_present": false,
+      "license_key_if_present": "synthetic unregistered audit key",
+      "isolated_network": true,
+      "cached_ip_lookup_fixture": false,
+      "started_utc": "2026-11-22T12:26:01Z",
+      "checks": [
+        {
+          "cycle": 0,
+          "elapsed_seconds": 5.787,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 1,
+          "elapsed_seconds": 16.045,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "forward_udp_matches": []
+        }
+      ],
+      "connected": true,
+      "status": "pass",
+      "remaining_namespaces": [],
+      "finished_utc": "2026-11-22T12:26:26Z",
+      "runner_exit": 0,
+      "license_guard_error_seen": false
+    },
+    "ipx-gre": {
+      "core_sha256": "b58e38316553b2fb06bbaeab050f07505e2aa93c563008b4665a6b34e77537f3",
+      "mode": "gre",
+      "l4_reverse_forward": false,
+      "l4_direct_forward": false,
+      "udp_tested": true,
+      "expected_failure": false,
+      "expected_later_failure": false,
+      "wrong_psk": false,
+      "license_section_present": false,
+      "license_key_if_present": "synthetic unregistered audit key",
+      "isolated_network": true,
+      "cached_ip_lookup_fixture": false,
+      "started_utc": "2026-11-22T12:26:02Z",
+      "checks": [
+        {
+          "cycle": 0,
+          "elapsed_seconds": 4.85,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 1,
+          "elapsed_seconds": 15.148,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "forward_udp_matches": []
+        }
+      ],
+      "connected": true,
+      "status": "pass",
+      "remaining_namespaces": [],
+      "finished_utc": "2026-11-22T12:26:26Z",
+      "runner_exit": 0,
+      "license_guard_error_seen": false
+    },
+    "ipx-esp": {
+      "core_sha256": "b58e38316553b2fb06bbaeab050f07505e2aa93c563008b4665a6b34e77537f3",
+      "mode": "esp",
+      "l4_reverse_forward": false,
+      "l4_direct_forward": false,
+      "udp_tested": true,
+      "expected_failure": false,
+      "expected_later_failure": false,
+      "wrong_psk": false,
+      "license_section_present": false,
+      "license_key_if_present": "synthetic unregistered audit key",
+      "isolated_network": true,
+      "cached_ip_lookup_fixture": false,
+      "started_utc": "2026-11-22T12:26:30Z",
+      "checks": [
+        {
+          "cycle": 0,
+          "elapsed_seconds": 3.049,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 1,
+          "elapsed_seconds": 11.804,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "forward_udp_matches": []
+        }
+      ],
+      "connected": true,
+      "status": "pass",
+      "remaining_namespaces": [],
+      "finished_utc": "2026-11-22T12:26:50Z",
+      "runner_exit": 0,
+      "license_guard_error_seen": false
+    },
+    "ipx-ah": {
+      "core_sha256": "b58e38316553b2fb06bbaeab050f07505e2aa93c563008b4665a6b34e77537f3",
+      "mode": "ah",
+      "l4_reverse_forward": false,
+      "l4_direct_forward": false,
+      "udp_tested": true,
+      "expected_failure": false,
+      "expected_later_failure": false,
+      "wrong_psk": false,
+      "license_section_present": false,
+      "license_key_if_present": "synthetic unregistered audit key",
+      "isolated_network": true,
+      "cached_ip_lookup_fixture": false,
+      "started_utc": "2026-11-22T12:26:30Z",
+      "checks": [
+        {
+          "cycle": 0,
+          "elapsed_seconds": 2.978,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 1,
+          "elapsed_seconds": 12.074,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "forward_udp_matches": []
+        }
+      ],
+      "connected": true,
+      "status": "pass",
+      "remaining_namespaces": [],
+      "finished_utc": "2026-11-22T12:26:51Z",
+      "runner_exit": 0,
+      "license_guard_error_seen": false
+    },
+    "reject-wrong-psk": {
+      "core_sha256": "b58e38316553b2fb06bbaeab050f07505e2aa93c563008b4665a6b34e77537f3",
+      "mode": "ws",
+      "l4_reverse_forward": false,
+      "l4_direct_forward": true,
+      "udp_tested": false,
+      "expected_failure": true,
+      "expected_later_failure": false,
+      "wrong_psk": true,
+      "license_section_present": false,
+      "license_key_if_present": "synthetic unregistered audit key",
+      "isolated_network": true,
+      "cached_ip_lookup_fixture": false,
+      "started_utc": "2026-11-22T12:26:52Z",
+      "checks": [],
+      "connected": false,
+      "status": "pass",
+      "remaining_namespaces": [],
+      "finished_utc": "2026-11-22T12:27:22Z",
+      "runner_exit": 0,
+      "license_guard_error_seen": false
+    },
+    "original-no-license": {
+      "core_sha256": "a8b707d862b02ccd528ce11f191249c6062898f31319525da268b1a08533fde5",
+      "mode": "ws",
+      "l4_reverse_forward": false,
+      "l4_direct_forward": true,
+      "udp_tested": false,
+      "expected_failure": true,
+      "expected_later_failure": false,
+      "wrong_psk": false,
+      "license_section_present": false,
+      "license_key_if_present": "synthetic unregistered audit key",
+      "isolated_network": true,
+      "cached_ip_lookup_fixture": false,
+      "started_utc": "2026-11-22T12:34:21Z",
+      "checks": [],
+      "connected": false,
+      "core_exit_codes_at_ready": [
+        null,
+        1
+      ],
+      "status": "pass",
+      "remaining_namespaces": [],
+      "finished_utc": "2026-11-22T12:35:55Z",
+      "runner_exit": 0
+    },
+    "peer-restart": {
+      "core_sha256": "b58e38316553b2fb06bbaeab050f07505e2aa93c563008b4665a6b34e77537f3",
+      "mode": "ws",
+      "l4_reverse_forward": false,
+      "l4_direct_forward": true,
+      "udp_tested": false,
+      "expected_failure": false,
+      "expected_later_failure": false,
+      "wrong_psk": false,
+      "license_section_present": false,
+      "license_key_if_present": "synthetic unregistered audit key",
+      "isolated_network": true,
+      "cached_ip_lookup_fixture": false,
+      "started_utc": "2026-11-22T12:27:25Z",
+      "checks": [
+        {
+          "cycle": 0,
+          "elapsed_seconds": 1.306,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 1,
+          "elapsed_seconds": 17.33,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 2,
+          "elapsed_seconds": 24.319,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 3,
+          "elapsed_seconds": 30.696,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        }
+      ],
+      "connected": true,
+      "peer_signal_edge_exit_code": 1,
+      "service_restart_policy_modeled": "Restart=on-failure (the packaged unit)",
+      "peer_restart_recovered": true,
+      "status": "pass",
+      "remaining_namespaces": [],
+      "finished_utc": "2026-11-22T12:28:12Z",
+      "runner_exit": 0,
+      "license_guard_error_seen": false
+    },
+    "ws-bounded": {
+      "core_sha256": "b58e38316553b2fb06bbaeab050f07505e2aa93c563008b4665a6b34e77537f3",
+      "mode": "ws",
+      "l4_reverse_forward": false,
+      "l4_direct_forward": true,
+      "udp_tested": false,
+      "expected_failure": false,
+      "expected_later_failure": false,
+      "wrong_psk": false,
+      "license_section_present": false,
+      "license_key_if_present": "synthetic unregistered audit key",
+      "isolated_network": true,
+      "cached_ip_lookup_fixture": false,
+      "started_utc": "2026-11-22T12:25:13Z",
+      "checks": [
+        {
+          "cycle": 0,
+          "elapsed_seconds": 1.277,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 1,
+          "elapsed_seconds": 35.463,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 2,
+          "elapsed_seconds": 71.262,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 3,
+          "elapsed_seconds": 106.915,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 4,
+          "elapsed_seconds": 139.076,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 5,
+          "elapsed_seconds": 171.164,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 6,
+          "elapsed_seconds": 205.382,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 7,
+          "elapsed_seconds": 239.672,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 8,
+          "elapsed_seconds": 288.6,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 9,
+          "elapsed_seconds": 320.154,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 10,
+          "elapsed_seconds": 352.263,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 11,
+          "elapsed_seconds": 384.728,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 12,
+          "elapsed_seconds": 416.409,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 13,
+          "elapsed_seconds": 447.866,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 14,
+          "elapsed_seconds": 479.105,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 15,
+          "elapsed_seconds": 510.624,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 16,
+          "elapsed_seconds": 544.903,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 17,
+          "elapsed_seconds": 576.673,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 18,
+          "elapsed_seconds": 608.202,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 19,
+          "elapsed_seconds": 639.908,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 20,
+          "elapsed_seconds": 671.437,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 21,
+          "elapsed_seconds": 702.716,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 22,
+          "elapsed_seconds": 735.651,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 23,
+          "elapsed_seconds": 767.886,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 24,
+          "elapsed_seconds": 799.249,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 25,
+          "elapsed_seconds": 830.765,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 26,
+          "elapsed_seconds": 863.833,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 27,
+          "elapsed_seconds": 895.796,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 28,
+          "elapsed_seconds": 927.828,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 29,
+          "elapsed_seconds": 959.102,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 30,
+          "elapsed_seconds": 991.154,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        }
+      ],
+      "connected": true,
+      "status": "pass",
+      "error": "KeyboardInterrupt: ",
+      "remaining_namespaces": [],
+      "finished_utc": "2026-11-22T12:42:30Z",
+      "runner_exit": 0,
+      "user_requested_stop": {
+        "user_requested_stop": true,
+        "last_success_seconds": 991.154,
+        "completed_cycles": 31,
+        "stopped_utc": "2026-11-22T12:42:29Z"
+      },
+      "license_guard_error_seen": false,
+      "original_status": "error",
+      "scope": "Completed payload cycles only; the user requested stopping before the planned 21-minute deadline"
+    },
+    "ws-reverse": {
+      "core_sha256": "b58e38316553b2fb06bbaeab050f07505e2aa93c563008b4665a6b34e77537f3",
+      "mode": "ws",
+      "l4_reverse_forward": true,
+      "l4_direct_forward": false,
+      "udp_tested": false,
+      "expected_failure": false,
+      "expected_later_failure": false,
+      "wrong_psk": false,
+      "license_section_present": false,
+      "license_key_if_present": "synthetic unregistered audit key",
+      "isolated_network": true,
+      "cached_ip_lookup_fixture": true,
+      "started_utc": "2026-11-22T12:27:29Z",
+      "checks": [
+        {
+          "cycle": 0,
+          "elapsed_seconds": 1.3,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 1,
+          "elapsed_seconds": 8.938,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 2,
+          "elapsed_seconds": 21.286,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 3,
+          "elapsed_seconds": 29.542,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 4,
+          "elapsed_seconds": 36.724,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        }
+      ],
+      "analysis_only_ip_fixture_sha256": "47dd1e4da6f9a0d9ac313189f1e833f39687a722735437d913bd452bceff3fd5",
+      "connected": true,
+      "status": "pass",
+      "remaining_namespaces": [],
+      "finished_utc": "2026-11-22T12:28:15Z",
+      "runner_exit": 0
+    },
+    "ws-cdn-reverse": {
+      "core_sha256": "b58e38316553b2fb06bbaeab050f07505e2aa93c563008b4665a6b34e77537f3",
+      "mode": "ws",
+      "l4_reverse_forward": true,
+      "l4_direct_forward": false,
+      "udp_tested": false,
+      "expected_failure": false,
+      "expected_later_failure": false,
+      "wrong_psk": false,
+      "license_section_present": true,
+      "license_key_if_present": "synthetic unregistered audit key",
+      "isolated_network": true,
+      "cached_ip_lookup_fixture": true,
+      "started_utc": "2026-11-22T12:28:17Z",
+      "checks": [
+        {
+          "cycle": 0,
+          "elapsed_seconds": 1.086,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 1,
+          "elapsed_seconds": 9.569,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 2,
+          "elapsed_seconds": 17.922,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 3,
+          "elapsed_seconds": 27.79,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 4,
+          "elapsed_seconds": 36.238,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        }
+      ],
+      "analysis_only_ip_fixture_sha256": "47dd1e4da6f9a0d9ac313189f1e833f39687a722735437d913bd452bceff3fd5",
+      "connected": true,
+      "status": "pass",
+      "remaining_namespaces": [],
+      "finished_utc": "2026-11-22T12:29:01Z",
+      "runner_exit": 0
+    },
+    "xhttp-reverse": {
+      "core_sha256": "b58e38316553b2fb06bbaeab050f07505e2aa93c563008b4665a6b34e77537f3",
+      "mode": "xhttp",
+      "l4_reverse_forward": true,
+      "l4_direct_forward": false,
+      "udp_tested": false,
+      "expected_failure": false,
+      "expected_later_failure": false,
+      "wrong_psk": false,
+      "license_section_present": false,
+      "license_key_if_present": "synthetic unregistered audit key",
+      "isolated_network": true,
+      "cached_ip_lookup_fixture": true,
+      "started_utc": "2026-11-22T12:29:03Z",
+      "checks": [
+        {
+          "cycle": 0,
+          "elapsed_seconds": 1.643,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 1,
+          "elapsed_seconds": 10.407,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        }
+      ],
+      "analysis_only_ip_fixture_sha256": "47dd1e4da6f9a0d9ac313189f1e833f39687a722735437d913bd452bceff3fd5",
+      "connected": true,
+      "status": "pass",
+      "remaining_namespaces": [],
+      "finished_utc": "2026-11-22T12:29:21Z",
+      "runner_exit": 0
+    },
+    "tcpfwd-reverse": {
+      "core_sha256": "b58e38316553b2fb06bbaeab050f07505e2aa93c563008b4665a6b34e77537f3",
+      "mode": "tcpfwd",
+      "l4_reverse_forward": true,
+      "l4_direct_forward": false,
+      "udp_tested": false,
+      "expected_failure": false,
+      "expected_later_failure": false,
+      "wrong_psk": false,
+      "license_section_present": false,
+      "license_key_if_present": "synthetic unregistered audit key",
+      "isolated_network": true,
+      "cached_ip_lookup_fixture": true,
+      "started_utc": "2026-11-22T12:29:24Z",
+      "checks": [
+        {
+          "cycle": 0,
+          "elapsed_seconds": 1.238,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 1,
+          "elapsed_seconds": 9.458,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        }
+      ],
+      "analysis_only_ip_fixture_sha256": "47dd1e4da6f9a0d9ac313189f1e833f39687a722735437d913bd452bceff3fd5",
+      "connected": true,
+      "status": "pass",
+      "remaining_namespaces": [],
+      "finished_utc": "2026-11-22T12:29:42Z",
+      "runner_exit": 0
+    },
+    "target-binding-regression": {
+      "core_sha256": "b58e38316553b2fb06bbaeab050f07505e2aa93c563008b4665a6b34e77537f3",
+      "mode": "tcp",
+      "l4_reverse_forward": false,
+      "l4_direct_forward": false,
+      "udp_tested": false,
+      "expected_failure": false,
+      "expected_later_failure": false,
+      "wrong_psk": false,
+      "license_section_present": false,
+      "license_key_if_present": "synthetic unregistered audit key",
+      "isolated_network": true,
+      "cached_ip_lookup_fixture": false,
+      "started_utc": "2026-11-22T12:25:05Z",
+      "checks": [
+        {
+          "cycle": 0,
+          "elapsed_seconds": 2.353,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        },
+        {
+          "cycle": 1,
+          "elapsed_seconds": 10.041,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": []
+        }
+      ],
+      "wrong_destination_binding_rejected": true,
+      "fix": "Destination service changed from loopback-only to accepting its TUN address; tunnel executable was unchanged.",
+      "connected": true,
+      "status": "pass",
+      "remaining_namespaces": [],
+      "finished_utc": "2026-11-22T12:25:23Z",
+      "runner_exit": 0
+    },
+    "l4-udp-forward": {
+      "core_sha256": "b58e38316553b2fb06bbaeab050f07505e2aa93c563008b4665a6b34e77537f3",
+      "mode": "ws",
+      "l4_reverse_forward": false,
+      "l4_direct_forward": true,
+      "udp_tested": false,
+      "expected_failure": false,
+      "expected_later_failure": false,
+      "wrong_psk": false,
+      "license_section_present": false,
+      "license_key_if_present": "synthetic unregistered audit key",
+      "isolated_network": true,
+      "cached_ip_lookup_fixture": false,
+      "started_utc": "2026-11-22T12:30:07Z",
+      "checks": [
+        {
+          "cycle": 0,
+          "elapsed_seconds": 1.273,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "cycle": 1,
+          "elapsed_seconds": 14.99,
+          "core_exit_codes": [
+            null,
+            null
+          ],
+          "download_ok": true,
+          "download_bytes": 1048576,
+          "upload_ok": true,
+          "upload_bytes": 127759,
+          "udp_matches": [],
+          "forward_udp_matches": [
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      ],
+      "connected": true,
+      "kernel_forward_rules_seen": "",
+      "status": "pass",
+      "remaining_namespaces": [],
+      "finished_utc": "2026-11-22T12:30:38Z",
+      "runner_exit": 0
+    }
+  },
+  "native_abi_cases": 18,
+  "installer_cases": 8,
+  "diagnostic_cases": 6,
+  "long_run_last_success_seconds": 991.154,
+  "long_run_successful_cycles": 31,
+  "initial_attempts": {
+    "started_utc": "2026-11-22T12:20:45Z",
+    "active": [],
+    "results": {
+      "tls-direct": {
+        "core_sha256": "b58e38316553b2fb06bbaeab050f07505e2aa93c563008b4665a6b34e77537f3",
+        "mode": "tls",
+        "l4_reverse_forward": false,
+        "l4_direct_forward": true,
+        "udp_tested": false,
+        "expected_failure": false,
+        "expected_later_failure": false,
+        "wrong_psk": false,
+        "license_section_present": false,
+        "license_key_if_present": "synthetic unregistered audit key",
+        "isolated_network": true,
+        "cached_ip_lookup_fixture": false,
+        "started_utc": "2026-11-22T12:20:58Z",
+        "checks": [
+          {
+            "cycle": 0,
+            "elapsed_seconds": 1.595,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [],
+            "forward_udp_matches": []
+          },
+          {
+            "cycle": 1,
+            "elapsed_seconds": 7.918,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [],
+            "forward_udp_matches": []
+          }
+        ],
+        "connected": true,
+        "status": "pass",
+        "remaining_namespaces": [],
+        "finished_utc": "2026-11-22T12:21:21Z",
+        "runner_exit": 0,
+        "license_guard_error_seen": false
+      },
+      "wss-direct": {
+        "core_sha256": "b58e38316553b2fb06bbaeab050f07505e2aa93c563008b4665a6b34e77537f3",
+        "mode": "wss",
+        "l4_reverse_forward": false,
+        "l4_direct_forward": true,
+        "udp_tested": false,
+        "expected_failure": false,
+        "expected_later_failure": false,
+        "wrong_psk": false,
+        "license_section_present": false,
+        "license_key_if_present": "synthetic unregistered audit key",
+        "isolated_network": true,
+        "cached_ip_lookup_fixture": false,
+        "started_utc": "2026-11-22T12:21:23Z",
+        "checks": [
+          {
+            "cycle": 0,
+            "elapsed_seconds": 2.387,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [],
+            "forward_udp_matches": []
+          },
+          {
+            "cycle": 1,
+            "elapsed_seconds": 9.497,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [],
+            "forward_udp_matches": []
+          }
+        ],
+        "connected": true,
+        "status": "pass",
+        "remaining_namespaces": [],
+        "finished_utc": "2026-11-22T12:21:47Z",
+        "runner_exit": 0,
+        "license_guard_error_seen": false
+      },
+      "xhttps-direct": {
+        "core_sha256": "b58e38316553b2fb06bbaeab050f07505e2aa93c563008b4665a6b34e77537f3",
+        "mode": "xhttps",
+        "l4_reverse_forward": false,
+        "l4_direct_forward": true,
+        "udp_tested": false,
+        "expected_failure": false,
+        "expected_later_failure": false,
+        "wrong_psk": false,
+        "license_section_present": false,
+        "license_key_if_present": "synthetic unregistered audit key",
+        "isolated_network": true,
+        "cached_ip_lookup_fixture": false,
+        "started_utc": "2026-11-22T12:21:48Z",
+        "checks": [
+          {
+            "cycle": 0,
+            "elapsed_seconds": 1.237,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [],
+            "forward_udp_matches": []
+          },
+          {
+            "cycle": 1,
+            "elapsed_seconds": 7.958,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [],
+            "forward_udp_matches": []
+          }
+        ],
+        "connected": true,
+        "status": "pass",
+        "remaining_namespaces": [],
+        "finished_utc": "2026-11-22T12:22:11Z",
+        "runner_exit": 0,
+        "license_guard_error_seen": false
+      },
+      "xhttp-direct": {
+        "core_sha256": "b58e38316553b2fb06bbaeab050f07505e2aa93c563008b4665a6b34e77537f3",
+        "mode": "xhttp",
+        "l4_reverse_forward": false,
+        "l4_direct_forward": true,
+        "udp_tested": false,
+        "expected_failure": false,
+        "expected_later_failure": false,
+        "wrong_psk": false,
+        "license_section_present": false,
+        "license_key_if_present": "synthetic unregistered audit key",
+        "isolated_network": true,
+        "cached_ip_lookup_fixture": false,
+        "started_utc": "2026-11-22T12:22:15Z",
+        "checks": [
+          {
+            "cycle": 0,
+            "elapsed_seconds": 2.935,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [],
+            "forward_udp_matches": []
+          },
+          {
+            "cycle": 1,
+            "elapsed_seconds": 9.732,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [],
+            "forward_udp_matches": []
+          }
+        ],
+        "connected": true,
+        "status": "pass",
+        "remaining_namespaces": [],
+        "finished_utc": "2026-11-22T12:22:38Z",
+        "runner_exit": 0,
+        "license_guard_error_seen": false
+      },
+      "tcpfwd-direct": {
+        "core_sha256": "b58e38316553b2fb06bbaeab050f07505e2aa93c563008b4665a6b34e77537f3",
+        "mode": "tcpfwd",
+        "l4_reverse_forward": false,
+        "l4_direct_forward": true,
+        "udp_tested": false,
+        "expected_failure": false,
+        "expected_later_failure": false,
+        "wrong_psk": false,
+        "license_section_present": false,
+        "license_key_if_present": "synthetic unregistered audit key",
+        "isolated_network": true,
+        "cached_ip_lookup_fixture": false,
+        "started_utc": "2026-11-22T12:22:42Z",
+        "checks": [
+          {
+            "cycle": 0,
+            "elapsed_seconds": 1.247,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [],
+            "forward_udp_matches": []
+          },
+          {
+            "cycle": 1,
+            "elapsed_seconds": 9.36,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [],
+            "forward_udp_matches": []
+          }
+        ],
+        "connected": true,
+        "status": "pass",
+        "remaining_namespaces": [],
+        "finished_utc": "2026-11-22T12:22:59Z",
+        "runner_exit": 0,
+        "license_guard_error_seen": false
+      },
+      "tcpmux-direct": {
+        "core_sha256": "b58e38316553b2fb06bbaeab050f07505e2aa93c563008b4665a6b34e77537f3",
+        "mode": "tcpmux",
+        "l4_reverse_forward": false,
+        "l4_direct_forward": true,
+        "udp_tested": false,
+        "expected_failure": false,
+        "expected_later_failure": false,
+        "wrong_psk": false,
+        "license_section_present": false,
+        "license_key_if_present": "synthetic unregistered audit key",
+        "isolated_network": true,
+        "cached_ip_lookup_fixture": false,
+        "started_utc": "2026-11-22T12:23:03Z",
+        "checks": [
+          {
+            "cycle": 0,
+            "elapsed_seconds": 1.844,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [],
+            "forward_udp_matches": []
+          },
+          {
+            "cycle": 1,
+            "elapsed_seconds": 8.52,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [],
+            "forward_udp_matches": []
+          }
+        ],
+        "connected": true,
+        "status": "pass",
+        "remaining_namespaces": [],
+        "finished_utc": "2026-11-22T12:23:21Z",
+        "runner_exit": 0,
+        "license_guard_error_seen": false
+      },
+      "tun-tcp": {
+        "core_sha256": "b58e38316553b2fb06bbaeab050f07505e2aa93c563008b4665a6b34e77537f3",
+        "mode": "tcp",
+        "l4_reverse_forward": false,
+        "l4_direct_forward": false,
+        "udp_tested": true,
+        "expected_failure": false,
+        "expected_later_failure": false,
+        "wrong_psk": false,
+        "license_section_present": false,
+        "license_key_if_present": "synthetic unregistered audit key",
+        "isolated_network": true,
+        "cached_ip_lookup_fixture": false,
+        "started_utc": "2026-11-22T12:23:23Z",
+        "checks": [
+          {
+            "cycle": 0,
+            "elapsed_seconds": 3.268,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "forward_udp_matches": []
+          }
+        ],
+        "connected": true,
+        "status": "pass",
+        "remaining_namespaces": [],
+        "finished_utc": "2026-11-22T12:23:40Z",
+        "runner_exit": 0,
+        "license_guard_error_seen": false
+      },
+      "ws-direct-21m": {
+        "core_sha256": "b58e38316553b2fb06bbaeab050f07505e2aa93c563008b4665a6b34e77537f3",
+        "mode": "ws",
+        "l4_reverse_forward": false,
+        "l4_direct_forward": true,
+        "udp_tested": false,
+        "expected_failure": false,
+        "expected_later_failure": false,
+        "wrong_psk": false,
+        "license_section_present": false,
+        "license_key_if_present": "synthetic unregistered audit key",
+        "isolated_network": true,
+        "cached_ip_lookup_fixture": false,
+        "started_utc": "2026-11-22T12:20:58Z",
+        "checks": [
+          {
+            "cycle": 0,
+            "elapsed_seconds": 1.588,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [],
+            "forward_udp_matches": []
+          },
+          {
+            "cycle": 1,
+            "elapsed_seconds": 33.617,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [],
+            "forward_udp_matches": []
+          },
+          {
+            "cycle": 2,
+            "elapsed_seconds": 66.349,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [],
+            "forward_udp_matches": []
+          },
+          {
+            "cycle": 3,
+            "elapsed_seconds": 98.313,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [],
+            "forward_udp_matches": []
+          },
+          {
+            "cycle": 4,
+            "elapsed_seconds": 129.883,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [],
+            "forward_udp_matches": []
+          }
+        ],
+        "connected": true,
+        "status": "error",
+        "error": "TimeoutExpired: Command '('ip', 'netns', 'exec', 'pgn-ir-46', 'curl', '--noproxy', '*', '-fsS', '--max-time', '5', 'http://198.18.18.1:58085/', '-o', '/lab/ws-direct-21m/download.bin')' timed out after 10 seconds",
+        "remaining_namespaces": [],
+        "finished_utc": "2026-11-22T12:24:02Z",
+        "runner_exit": 0,
+        "license_guard_error_seen": false
+      },
+      "tun-num1": {
+        "core_sha256": "b58e38316553b2fb06bbaeab050f07505e2aa93c563008b4665a6b34e77537f3",
+        "mode": "PGprotocol-NUM1",
+        "l4_reverse_forward": false,
+        "l4_direct_forward": false,
+        "udp_tested": true,
+        "expected_failure": false,
+        "expected_later_failure": false,
+        "wrong_psk": false,
+        "license_section_present": false,
+        "license_key_if_present": "synthetic unregistered audit key",
+        "isolated_network": true,
+        "cached_ip_lookup_fixture": false,
+        "started_utc": "2026-11-22T12:24:07Z",
+        "checks": [
+          {
+            "cycle": 0,
+            "elapsed_seconds": 1.778,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "forward_udp_matches": []
+          },
+          {
+            "cycle": 1,
+            "elapsed_seconds": 11.86,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "forward_udp_matches": []
+          }
+        ],
+        "connected": true,
+        "status": "pass",
+        "remaining_namespaces": [],
+        "finished_utc": "2026-11-22T12:24:27Z",
+        "runner_exit": 0,
+        "license_guard_error_seen": false
+      },
+      "tun-udp": {
+        "core_sha256": "b58e38316553b2fb06bbaeab050f07505e2aa93c563008b4665a6b34e77537f3",
+        "mode": "udp",
+        "l4_reverse_forward": false,
+        "l4_direct_forward": false,
+        "udp_tested": true,
+        "expected_failure": false,
+        "expected_later_failure": false,
+        "wrong_psk": false,
+        "license_section_present": false,
+        "license_key_if_present": "synthetic unregistered audit key",
+        "isolated_network": true,
+        "cached_ip_lookup_fixture": false,
+        "started_utc": "2026-11-22T12:24:03Z",
+        "checks": [
+          {
+            "cycle": 0,
+            "elapsed_seconds": 5.933,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "forward_udp_matches": []
+          },
+          {
+            "cycle": 1,
+            "elapsed_seconds": 17.905,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "forward_udp_matches": []
+          }
+        ],
+        "connected": true,
+        "status": "pass",
+        "remaining_namespaces": [],
+        "finished_utc": "2026-11-22T12:24:27Z",
+        "runner_exit": 0,
+        "license_guard_error_seen": false
+      },
+      "tun-num2": {
+        "core_sha256": "b58e38316553b2fb06bbaeab050f07505e2aa93c563008b4665a6b34e77537f3",
+        "mode": "PGprotocol-NUM2",
+        "l4_reverse_forward": false,
+        "l4_direct_forward": false,
+        "udp_tested": true,
+        "expected_failure": false,
+        "expected_later_failure": false,
+        "wrong_psk": false,
+        "license_section_present": false,
+        "license_key_if_present": "synthetic unregistered audit key",
+        "isolated_network": true,
+        "cached_ip_lookup_fixture": false,
+        "started_utc": "2026-11-22T12:24:31Z",
+        "checks": [
+          {
+            "cycle": 0,
+            "elapsed_seconds": 3.283,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "forward_udp_matches": []
+          },
+          {
+            "cycle": 1,
+            "elapsed_seconds": 14.002,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "forward_udp_matches": []
+          }
+        ],
+        "connected": true,
+        "status": "pass",
+        "remaining_namespaces": [],
+        "finished_utc": "2026-11-22T12:25:00Z",
+        "runner_exit": 0,
+        "license_guard_error_seen": false
+      },
+      "tun-num3": {
+        "core_sha256": "b58e38316553b2fb06bbaeab050f07505e2aa93c563008b4665a6b34e77537f3",
+        "mode": "PGprotocol-NUM3",
+        "l4_reverse_forward": false,
+        "l4_direct_forward": false,
+        "udp_tested": true,
+        "expected_failure": false,
+        "expected_later_failure": false,
+        "wrong_psk": false,
+        "license_section_present": false,
+        "license_key_if_present": "synthetic unregistered audit key",
+        "isolated_network": true,
+        "cached_ip_lookup_fixture": false,
+        "started_utc": "2026-11-22T12:24:31Z",
+        "checks": [
+          {
+            "cycle": 0,
+            "elapsed_seconds": 3.627,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "forward_udp_matches": []
+          },
+          {
+            "cycle": 1,
+            "elapsed_seconds": 14.428,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "forward_udp_matches": []
+          }
+        ],
+        "connected": true,
+        "status": "pass",
+        "remaining_namespaces": [],
+        "finished_utc": "2026-11-22T12:25:00Z",
+        "runner_exit": 0,
+        "license_guard_error_seen": false
+      },
+      "tun-ssh": {
+        "core_sha256": "b58e38316553b2fb06bbaeab050f07505e2aa93c563008b4665a6b34e77537f3",
+        "mode": "ssh",
+        "l4_reverse_forward": false,
+        "l4_direct_forward": false,
+        "udp_tested": true,
+        "expected_failure": false,
+        "expected_later_failure": false,
+        "wrong_psk": false,
+        "license_section_present": false,
+        "license_key_if_present": "synthetic unregistered audit key",
+        "isolated_network": true,
+        "cached_ip_lookup_fixture": false,
+        "started_utc": "2026-11-22T12:25:03Z",
+        "checks": [
+          {
+            "cycle": 0,
+            "elapsed_seconds": 2.038,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "forward_udp_matches": []
+          },
+          {
+            "cycle": 1,
+            "elapsed_seconds": 15.468,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "forward_udp_matches": []
+          }
+        ],
+        "connected": true,
+        "status": "pass",
+        "remaining_namespaces": [],
+        "finished_utc": "2026-11-22T12:25:23Z",
+        "runner_exit": 0,
+        "license_guard_error_seen": false
+      },
+      "tun-dns": {
+        "core_sha256": "b58e38316553b2fb06bbaeab050f07505e2aa93c563008b4665a6b34e77537f3",
+        "mode": "dns",
+        "l4_reverse_forward": false,
+        "l4_direct_forward": false,
+        "udp_tested": true,
+        "expected_failure": false,
+        "expected_later_failure": false,
+        "wrong_psk": false,
+        "license_section_present": false,
+        "license_key_if_present": "synthetic unregistered audit key",
+        "isolated_network": true,
+        "cached_ip_lookup_fixture": false,
+        "started_utc": "2026-11-22T12:25:02Z",
+        "checks": [
+          {
+            "cycle": 0,
+            "elapsed_seconds": 2.217,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "forward_udp_matches": []
+          },
+          {
+            "cycle": 1,
+            "elapsed_seconds": 15.906,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": false,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "forward_udp_matches": []
+          }
+        ],
+        "connected": true,
+        "status": "fail",
+        "remaining_namespaces": [],
+        "finished_utc": "2026-11-22T12:25:23Z",
+        "runner_exit": 0,
+        "license_guard_error_seen": false
+      },
+      "ipx-ipip": {
+        "core_sha256": "b58e38316553b2fb06bbaeab050f07505e2aa93c563008b4665a6b34e77537f3",
+        "mode": "ipip",
+        "l4_reverse_forward": false,
+        "l4_direct_forward": false,
+        "udp_tested": true,
+        "expected_failure": false,
+        "expected_later_failure": false,
+        "wrong_psk": false,
+        "license_section_present": false,
+        "license_key_if_present": "synthetic unregistered audit key",
+        "isolated_network": true,
+        "cached_ip_lookup_fixture": false,
+        "started_utc": "2026-11-22T12:25:28Z",
+        "checks": [
+          {
+            "cycle": 0,
+            "elapsed_seconds": 2.066,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "forward_udp_matches": []
+          },
+          {
+            "cycle": 1,
+            "elapsed_seconds": 14.285,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "forward_udp_matches": []
+          }
+        ],
+        "connected": true,
+        "status": "pass",
+        "remaining_namespaces": [],
+        "finished_utc": "2026-11-22T12:25:54Z",
+        "runner_exit": 0,
+        "license_guard_error_seen": false
+      },
+      "ipx-icmp": {
+        "core_sha256": "b58e38316553b2fb06bbaeab050f07505e2aa93c563008b4665a6b34e77537f3",
+        "mode": "icmp",
+        "l4_reverse_forward": false,
+        "l4_direct_forward": false,
+        "udp_tested": true,
+        "expected_failure": false,
+        "expected_later_failure": false,
+        "wrong_psk": false,
+        "license_section_present": false,
+        "license_key_if_present": "synthetic unregistered audit key",
+        "isolated_network": true,
+        "cached_ip_lookup_fixture": false,
+        "started_utc": "2026-11-22T12:25:28Z",
+        "checks": [
+          {
+            "cycle": 0,
+            "elapsed_seconds": 2.394,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "forward_udp_matches": []
+          },
+          {
+            "cycle": 1,
+            "elapsed_seconds": 15.91,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "forward_udp_matches": []
+          }
+        ],
+        "connected": true,
+        "status": "pass",
+        "remaining_namespaces": [],
+        "finished_utc": "2026-11-22T12:25:56Z",
+        "runner_exit": 0,
+        "license_guard_error_seen": false
+      },
+      "ipx-ospf": {
+        "core_sha256": "b58e38316553b2fb06bbaeab050f07505e2aa93c563008b4665a6b34e77537f3",
+        "mode": "ospf",
+        "l4_reverse_forward": false,
+        "l4_direct_forward": false,
+        "udp_tested": true,
+        "expected_failure": false,
+        "expected_later_failure": false,
+        "wrong_psk": false,
+        "license_section_present": false,
+        "license_key_if_present": "synthetic unregistered audit key",
+        "isolated_network": true,
+        "cached_ip_lookup_fixture": false,
+        "started_utc": "2026-11-22T12:26:01Z",
+        "checks": [
+          {
+            "cycle": 0,
+            "elapsed_seconds": 5.787,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "forward_udp_matches": []
+          },
+          {
+            "cycle": 1,
+            "elapsed_seconds": 16.045,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "forward_udp_matches": []
+          }
+        ],
+        "connected": true,
+        "status": "pass",
+        "remaining_namespaces": [],
+        "finished_utc": "2026-11-22T12:26:26Z",
+        "runner_exit": 0,
+        "license_guard_error_seen": false
+      },
+      "ipx-gre": {
+        "core_sha256": "b58e38316553b2fb06bbaeab050f07505e2aa93c563008b4665a6b34e77537f3",
+        "mode": "gre",
+        "l4_reverse_forward": false,
+        "l4_direct_forward": false,
+        "udp_tested": true,
+        "expected_failure": false,
+        "expected_later_failure": false,
+        "wrong_psk": false,
+        "license_section_present": false,
+        "license_key_if_present": "synthetic unregistered audit key",
+        "isolated_network": true,
+        "cached_ip_lookup_fixture": false,
+        "started_utc": "2026-11-22T12:26:02Z",
+        "checks": [
+          {
+            "cycle": 0,
+            "elapsed_seconds": 4.85,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "forward_udp_matches": []
+          },
+          {
+            "cycle": 1,
+            "elapsed_seconds": 15.148,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "forward_udp_matches": []
+          }
+        ],
+        "connected": true,
+        "status": "pass",
+        "remaining_namespaces": [],
+        "finished_utc": "2026-11-22T12:26:26Z",
+        "runner_exit": 0,
+        "license_guard_error_seen": false
+      },
+      "ipx-esp": {
+        "core_sha256": "b58e38316553b2fb06bbaeab050f07505e2aa93c563008b4665a6b34e77537f3",
+        "mode": "esp",
+        "l4_reverse_forward": false,
+        "l4_direct_forward": false,
+        "udp_tested": true,
+        "expected_failure": false,
+        "expected_later_failure": false,
+        "wrong_psk": false,
+        "license_section_present": false,
+        "license_key_if_present": "synthetic unregistered audit key",
+        "isolated_network": true,
+        "cached_ip_lookup_fixture": false,
+        "started_utc": "2026-11-22T12:26:30Z",
+        "checks": [
+          {
+            "cycle": 0,
+            "elapsed_seconds": 3.049,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "forward_udp_matches": []
+          },
+          {
+            "cycle": 1,
+            "elapsed_seconds": 11.804,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "forward_udp_matches": []
+          }
+        ],
+        "connected": true,
+        "status": "pass",
+        "remaining_namespaces": [],
+        "finished_utc": "2026-11-22T12:26:50Z",
+        "runner_exit": 0,
+        "license_guard_error_seen": false
+      },
+      "ipx-ah": {
+        "core_sha256": "b58e38316553b2fb06bbaeab050f07505e2aa93c563008b4665a6b34e77537f3",
+        "mode": "ah",
+        "l4_reverse_forward": false,
+        "l4_direct_forward": false,
+        "udp_tested": true,
+        "expected_failure": false,
+        "expected_later_failure": false,
+        "wrong_psk": false,
+        "license_section_present": false,
+        "license_key_if_present": "synthetic unregistered audit key",
+        "isolated_network": true,
+        "cached_ip_lookup_fixture": false,
+        "started_utc": "2026-11-22T12:26:30Z",
+        "checks": [
+          {
+            "cycle": 0,
+            "elapsed_seconds": 2.978,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "forward_udp_matches": []
+          },
+          {
+            "cycle": 1,
+            "elapsed_seconds": 12.074,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "forward_udp_matches": []
+          }
+        ],
+        "connected": true,
+        "status": "pass",
+        "remaining_namespaces": [],
+        "finished_utc": "2026-11-22T12:26:51Z",
+        "runner_exit": 0,
+        "license_guard_error_seen": false
+      },
+      "reject-wrong-psk": {
+        "core_sha256": "b58e38316553b2fb06bbaeab050f07505e2aa93c563008b4665a6b34e77537f3",
+        "mode": "ws",
+        "l4_reverse_forward": false,
+        "l4_direct_forward": true,
+        "udp_tested": false,
+        "expected_failure": true,
+        "expected_later_failure": false,
+        "wrong_psk": true,
+        "license_section_present": false,
+        "license_key_if_present": "synthetic unregistered audit key",
+        "isolated_network": true,
+        "cached_ip_lookup_fixture": false,
+        "started_utc": "2026-11-22T12:26:52Z",
+        "checks": [],
+        "connected": false,
+        "status": "pass",
+        "remaining_namespaces": [],
+        "finished_utc": "2026-11-22T12:27:22Z",
+        "runner_exit": 0,
+        "license_guard_error_seen": false
+      },
+      "original-no-license": {
+        "core_sha256": "a8b707d862b02ccd528ce11f191249c6062898f31319525da268b1a08533fde5",
+        "mode": "ws",
+        "l4_reverse_forward": false,
+        "l4_direct_forward": true,
+        "udp_tested": false,
+        "expected_failure": true,
+        "expected_later_failure": false,
+        "wrong_psk": false,
+        "license_section_present": false,
+        "license_key_if_present": "synthetic unregistered audit key",
+        "isolated_network": true,
+        "cached_ip_lookup_fixture": false,
+        "started_utc": "2026-11-22T12:26:54Z",
+        "checks": [],
+        "connected": false,
+        "status": "pass",
+        "remaining_namespaces": [],
+        "finished_utc": "2026-11-22T12:27:23Z",
+        "runner_exit": 0,
+        "license_guard_error_seen": false
+      },
+      "peer-restart": {
+        "core_sha256": "b58e38316553b2fb06bbaeab050f07505e2aa93c563008b4665a6b34e77537f3",
+        "mode": "ws",
+        "l4_reverse_forward": false,
+        "l4_direct_forward": true,
+        "udp_tested": false,
+        "expected_failure": false,
+        "expected_later_failure": false,
+        "wrong_psk": false,
+        "license_section_present": false,
+        "license_key_if_present": "synthetic unregistered audit key",
+        "isolated_network": true,
+        "cached_ip_lookup_fixture": false,
+        "started_utc": "2026-11-22T12:27:25Z",
+        "checks": [
+          {
+            "cycle": 0,
+            "elapsed_seconds": 1.306,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [],
+            "forward_udp_matches": []
+          },
+          {
+            "cycle": 1,
+            "elapsed_seconds": 17.33,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [],
+            "forward_udp_matches": []
+          },
+          {
+            "cycle": 2,
+            "elapsed_seconds": 24.319,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [],
+            "forward_udp_matches": []
+          },
+          {
+            "cycle": 3,
+            "elapsed_seconds": 30.696,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [],
+            "forward_udp_matches": []
+          }
+        ],
+        "connected": true,
+        "peer_signal_edge_exit_code": 1,
+        "service_restart_policy_modeled": "Restart=on-failure (the packaged unit)",
+        "peer_restart_recovered": true,
+        "status": "pass",
+        "remaining_namespaces": [],
+        "finished_utc": "2026-11-22T12:28:12Z",
+        "runner_exit": 0,
+        "license_guard_error_seen": false
+      }
+    },
+    "state": "fail",
+    "passed": false,
+    "finished_utc": "2026-11-22T12:28:12Z"
+  },
+  "extra_attempts": [
+    {
+      "name": "target-binding-regression",
+      "result": {
+        "core_sha256": "b58e38316553b2fb06bbaeab050f07505e2aa93c563008b4665a6b34e77537f3",
+        "mode": "tcp",
+        "l4_reverse_forward": false,
+        "l4_direct_forward": false,
+        "udp_tested": false,
+        "expected_failure": false,
+        "expected_later_failure": false,
+        "wrong_psk": false,
+        "license_section_present": false,
+        "license_key_if_present": "synthetic unregistered audit key",
+        "isolated_network": true,
+        "cached_ip_lookup_fixture": false,
+        "started_utc": "2026-11-22T12:25:05Z",
+        "checks": [
+          {
+            "cycle": 0,
+            "elapsed_seconds": 2.353,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [],
+            "forward_udp_matches": []
+          },
+          {
+            "cycle": 1,
+            "elapsed_seconds": 10.041,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [],
+            "forward_udp_matches": []
+          }
+        ],
+        "wrong_destination_binding_rejected": true,
+        "fix": "Destination service changed from loopback-only to accepting its TUN address; tunnel executable was unchanged.",
+        "connected": true,
+        "status": "pass",
+        "remaining_namespaces": [],
+        "finished_utc": "2026-11-22T12:25:23Z",
+        "runner_exit": 0
+      }
+    },
+    {
+      "name": "l4-udp-forward",
+      "result": {
+        "core_sha256": "b58e38316553b2fb06bbaeab050f07505e2aa93c563008b4665a6b34e77537f3",
+        "mode": "ws",
+        "l4_reverse_forward": false,
+        "l4_direct_forward": true,
+        "udp_tested": false,
+        "expected_failure": false,
+        "expected_later_failure": false,
+        "wrong_psk": false,
+        "license_section_present": false,
+        "license_key_if_present": "synthetic unregistered audit key",
+        "isolated_network": true,
+        "cached_ip_lookup_fixture": false,
+        "started_utc": "2026-11-22T12:25:27Z",
+        "checks": [],
+        "connected": false,
+        "status": "fail",
+        "remaining_namespaces": [],
+        "finished_utc": "2026-11-22T12:25:54Z",
+        "runner_exit": 0
+      }
+    }
+  ],
+  "supplement_attempts": [
+    {
+      "name": "l4-udp-forward-corrected",
+      "result": {
+        "core_sha256": "b58e38316553b2fb06bbaeab050f07505e2aa93c563008b4665a6b34e77537f3",
+        "mode": "ws",
+        "l4_reverse_forward": false,
+        "l4_direct_forward": true,
+        "udp_tested": false,
+        "expected_failure": false,
+        "expected_later_failure": false,
+        "wrong_psk": false,
+        "license_section_present": false,
+        "license_key_if_present": "synthetic unregistered audit key",
+        "isolated_network": true,
+        "cached_ip_lookup_fixture": false,
+        "started_utc": "2026-11-22T12:30:07Z",
+        "checks": [
+          {
+            "cycle": 0,
+            "elapsed_seconds": 1.273,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [],
+            "forward_udp_matches": [
+              true,
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "cycle": 1,
+            "elapsed_seconds": 14.99,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [],
+            "forward_udp_matches": [
+              true,
+              true,
+              true,
+              true
+            ]
+          }
+        ],
+        "connected": true,
+        "kernel_forward_rules_seen": "",
+        "status": "pass",
+        "remaining_namespaces": [],
+        "finished_utc": "2026-11-22T12:30:38Z",
+        "runner_exit": 0
+      }
+    },
+    {
+      "name": "tun-dns-12s-deadline",
+      "result": {
+        "core_sha256": "b58e38316553b2fb06bbaeab050f07505e2aa93c563008b4665a6b34e77537f3",
+        "mode": "dns",
+        "l4_reverse_forward": false,
+        "l4_direct_forward": false,
+        "udp_tested": true,
+        "expected_failure": false,
+        "expected_later_failure": false,
+        "wrong_psk": false,
+        "license_section_present": false,
+        "license_key_if_present": "synthetic unregistered audit key",
+        "isolated_network": true,
+        "cached_ip_lookup_fixture": false,
+        "started_utc": "2026-11-22T12:30:39Z",
+        "checks": [
+          {
+            "cycle": 0,
+            "elapsed_seconds": 2.069,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "forward_udp_matches": []
+          },
+          {
+            "cycle": 1,
+            "elapsed_seconds": 11.762,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "forward_udp_matches": []
+          },
+          {
+            "cycle": 2,
+            "elapsed_seconds": 20.773,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "forward_udp_matches": []
+          }
+        ],
+        "connected": true,
+        "status": "pass",
+        "remaining_namespaces": [],
+        "finished_utc": "2026-11-22T12:31:04Z",
+        "runner_exit": 0
+      }
+    }
+  ],
+  "reverse_attempts": [
+    {
+      "name": "ws-reverse",
+      "result": {
+        "core_sha256": "b58e38316553b2fb06bbaeab050f07505e2aa93c563008b4665a6b34e77537f3",
+        "mode": "ws",
+        "l4_reverse_forward": true,
+        "l4_direct_forward": false,
+        "udp_tested": false,
+        "expected_failure": false,
+        "expected_later_failure": false,
+        "wrong_psk": false,
+        "license_section_present": false,
+        "license_key_if_present": "synthetic unregistered audit key",
+        "isolated_network": true,
+        "cached_ip_lookup_fixture": true,
+        "started_utc": "2026-11-22T12:27:29Z",
+        "checks": [
+          {
+            "cycle": 0,
+            "elapsed_seconds": 1.3,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [],
+            "forward_udp_matches": []
+          },
+          {
+            "cycle": 1,
+            "elapsed_seconds": 8.938,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [],
+            "forward_udp_matches": []
+          },
+          {
+            "cycle": 2,
+            "elapsed_seconds": 21.286,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [],
+            "forward_udp_matches": []
+          },
+          {
+            "cycle": 3,
+            "elapsed_seconds": 29.542,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [],
+            "forward_udp_matches": []
+          },
+          {
+            "cycle": 4,
+            "elapsed_seconds": 36.724,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [],
+            "forward_udp_matches": []
+          }
+        ],
+        "analysis_only_ip_fixture_sha256": "47dd1e4da6f9a0d9ac313189f1e833f39687a722735437d913bd452bceff3fd5",
+        "connected": true,
+        "status": "pass",
+        "remaining_namespaces": [],
+        "finished_utc": "2026-11-22T12:28:15Z",
+        "runner_exit": 0
+      }
+    },
+    {
+      "name": "ws-cdn-reverse",
+      "result": {
+        "core_sha256": "b58e38316553b2fb06bbaeab050f07505e2aa93c563008b4665a6b34e77537f3",
+        "mode": "ws",
+        "l4_reverse_forward": true,
+        "l4_direct_forward": false,
+        "udp_tested": false,
+        "expected_failure": false,
+        "expected_later_failure": false,
+        "wrong_psk": false,
+        "license_section_present": true,
+        "license_key_if_present": "synthetic unregistered audit key",
+        "isolated_network": true,
+        "cached_ip_lookup_fixture": true,
+        "started_utc": "2026-11-22T12:28:17Z",
+        "checks": [
+          {
+            "cycle": 0,
+            "elapsed_seconds": 1.086,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [],
+            "forward_udp_matches": []
+          },
+          {
+            "cycle": 1,
+            "elapsed_seconds": 9.569,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [],
+            "forward_udp_matches": []
+          },
+          {
+            "cycle": 2,
+            "elapsed_seconds": 17.922,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [],
+            "forward_udp_matches": []
+          },
+          {
+            "cycle": 3,
+            "elapsed_seconds": 27.79,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [],
+            "forward_udp_matches": []
+          },
+          {
+            "cycle": 4,
+            "elapsed_seconds": 36.238,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [],
+            "forward_udp_matches": []
+          }
+        ],
+        "analysis_only_ip_fixture_sha256": "47dd1e4da6f9a0d9ac313189f1e833f39687a722735437d913bd452bceff3fd5",
+        "connected": true,
+        "status": "pass",
+        "remaining_namespaces": [],
+        "finished_utc": "2026-11-22T12:29:01Z",
+        "runner_exit": 0
+      }
+    },
+    {
+      "name": "xhttp-reverse",
+      "result": {
+        "core_sha256": "b58e38316553b2fb06bbaeab050f07505e2aa93c563008b4665a6b34e77537f3",
+        "mode": "xhttp",
+        "l4_reverse_forward": true,
+        "l4_direct_forward": false,
+        "udp_tested": false,
+        "expected_failure": false,
+        "expected_later_failure": false,
+        "wrong_psk": false,
+        "license_section_present": false,
+        "license_key_if_present": "synthetic unregistered audit key",
+        "isolated_network": true,
+        "cached_ip_lookup_fixture": true,
+        "started_utc": "2026-11-22T12:29:03Z",
+        "checks": [
+          {
+            "cycle": 0,
+            "elapsed_seconds": 1.643,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [],
+            "forward_udp_matches": []
+          },
+          {
+            "cycle": 1,
+            "elapsed_seconds": 10.407,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [],
+            "forward_udp_matches": []
+          }
+        ],
+        "analysis_only_ip_fixture_sha256": "47dd1e4da6f9a0d9ac313189f1e833f39687a722735437d913bd452bceff3fd5",
+        "connected": true,
+        "status": "pass",
+        "remaining_namespaces": [],
+        "finished_utc": "2026-11-22T12:29:21Z",
+        "runner_exit": 0
+      }
+    },
+    {
+      "name": "tcpfwd-reverse",
+      "result": {
+        "core_sha256": "b58e38316553b2fb06bbaeab050f07505e2aa93c563008b4665a6b34e77537f3",
+        "mode": "tcpfwd",
+        "l4_reverse_forward": true,
+        "l4_direct_forward": false,
+        "udp_tested": false,
+        "expected_failure": false,
+        "expected_later_failure": false,
+        "wrong_psk": false,
+        "license_section_present": false,
+        "license_key_if_present": "synthetic unregistered audit key",
+        "isolated_network": true,
+        "cached_ip_lookup_fixture": true,
+        "started_utc": "2026-11-22T12:29:24Z",
+        "checks": [
+          {
+            "cycle": 0,
+            "elapsed_seconds": 1.238,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [],
+            "forward_udp_matches": []
+          },
+          {
+            "cycle": 1,
+            "elapsed_seconds": 9.458,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [],
+            "forward_udp_matches": []
+          }
+        ],
+        "analysis_only_ip_fixture_sha256": "47dd1e4da6f9a0d9ac313189f1e833f39687a722735437d913bd452bceff3fd5",
+        "connected": true,
+        "status": "pass",
+        "remaining_namespaces": [],
+        "finished_utc": "2026-11-22T12:29:42Z",
+        "runner_exit": 0
+      }
+    },
+    {
+      "name": "tun-dns-retry",
+      "result": {
+        "core_sha256": "b58e38316553b2fb06bbaeab050f07505e2aa93c563008b4665a6b34e77537f3",
+        "mode": "dns",
+        "l4_reverse_forward": false,
+        "l4_direct_forward": false,
+        "udp_tested": true,
+        "expected_failure": false,
+        "expected_later_failure": false,
+        "wrong_psk": false,
+        "license_section_present": false,
+        "license_key_if_present": "synthetic unregistered audit key",
+        "isolated_network": true,
+        "cached_ip_lookup_fixture": false,
+        "started_utc": "2026-11-22T12:29:46Z",
+        "checks": [
+          {
+            "cycle": 0,
+            "elapsed_seconds": 2.462,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "forward_udp_matches": []
+          },
+          {
+            "cycle": 1,
+            "elapsed_seconds": 18.385,
+            "core_exit_codes": [
+              null,
+              null
+            ],
+            "download_ok": true,
+            "download_bytes": 1048576,
+            "upload_ok": true,
+            "upload_bytes": 127759,
+            "udp_matches": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "forward_udp_matches": []
+          }
+        ],
+        "connected": true,
+        "status": "pass",
+        "remaining_namespaces": [],
+        "finished_utc": "2026-11-22T12:30:14Z",
+        "runner_exit": 0
+      }
+    }
+  ],
+  "host_integrity": {
+    "owned_test_processes_remaining": 0,
+    "host_routes_unchanged": true,
+    "host_firewall_rules_unchanged": true,
+    "host_named_namespaces_unchanged": true,
+    "running_services_unchanged": true,
+    "production_services_installed_or_replaced": false,
+    "passed": true
+  },
+  "original_without_key_control": {
+    "core_sha256": "a8b707d862b02ccd528ce11f191249c6062898f31319525da268b1a08533fde5",
+    "mode": "ws",
+    "l4_reverse_forward": false,
+    "l4_direct_forward": true,
+    "udp_tested": false,
+    "expected_failure": true,
+    "expected_later_failure": false,
+    "wrong_psk": false,
+    "license_section_present": false,
+    "license_key_if_present": "synthetic unregistered audit key",
+    "isolated_network": true,
+    "cached_ip_lookup_fixture": false,
+    "started_utc": "2026-11-22T12:34:21Z",
+    "checks": [],
+    "connected": false,
+    "core_exit_codes_at_ready": [
+      null,
+      1
+    ],
+    "status": "pass",
+    "remaining_namespaces": [],
+    "finished_utc": "2026-11-22T12:35:55Z",
+    "runner_exit": 0
+  },
+  "limitations": [
+    "Linux amd64 only.",
+    "One initial WS long-test subprocess deadline was exceeded. The separate repeat used the same binary and was stopped at the user request before the planned 21-minute deadline. Only completed payload cycles are accepted.",
+    "One initial DNS transfer missed the five-second deadline. The separate default-deadline repeat passed. Initial failures remain recorded.",
+    "The first no-TUN UDP test fixture duplicated the forward TOML table. The corrected fixture was used for acceptance.",
+    "Reverse-mode tests replace external public-IP discovery only in a separate TEST-ONLY peer executable. It is excluded from delivery.",
+    "Local network-namespace tests do not establish production routing quality, licensed-original performance equivalence or indefinite stability.",
+    "Destination service, firewall, address and TCP/UDP selection require a valid deployment configuration."
+  ]
+}

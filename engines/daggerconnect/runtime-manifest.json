@@ -1,0 +1,58 @@
+{
+  "upstream_version": "2.35-0ubuntu3.15",
+  "upstream_url": "https://archive.ubuntu.com/ubuntu/pool/main/g/glibc/libc6_2.35-0ubuntu3.15_amd64.deb",
+  "upstream_deb_sha256": "79e35256227e16a607c154cdeb8d76ff12d20e31de286ea7fd9ad3b96fe0452d",
+  "files": {
+    "ld-linux-x86-64.so.2": "41daf7836f7fce21a40ca63a00c5caf21b05a35a76ccc075d86f1716212cdf01",
+    "libBrokenLocale.so.1": "cd8b8d5ab686d2bc9f323dd0ae6504a6bfd86156ec9e678efa7ac1857e3be9d7",
+    "libanl.so.1": "29bb120cd7e124602be9db4dd76bdf63d698d9e28547024042f96ddebb695730",
+    "libc.so.6": "b2cf6c33b74d2f22543b7a469a75b538911e690f769d0b238843a49465b83793",
+    "libc_malloc_debug.so.0": "3be457f3e74a6aea73dab81ab9a0493693f7ecfe98f895615c59acdcd55083ed",
+    "libdl.so.2": "3eaaa4aefd9c28f3867c96a427c3cbec9191cb61c4c9d0a2cb4a765d66064499",
+    "libm.so.6": "3dd5511ae94785c9f921429b0f2b2f7aabb461b6f0e6de6dfdbef15f24bdfee6",
+    "libmemusage.so": "9240d8cfcabe80558d27d160f3727f6bdbb666a9314cc0059b93ce5cb9a8507a",
+    "libmvec.so.1": "44e31b0cd6dcb6f8147ffc820f51e7140c429a6e0e7724dd00ad0ea4d18f4f51",
+    "libnsl.so.1": "9e8d8d2da0389c857e68c999562550200231c77b0cb8407208d9976c9e6f2903",
+    "libnss_compat.so.2": "95b9179b7b0051a2b21814dbd98879f50d1fc33e5c1b4956f8e7c1b9a852ecc9",
+    "libnss_dns.so.2": "10c3e1560711a52e4ec36b1e3220ae1c43e9a1638f449c3734b71c113e331dbb",
+    "libnss_files.so.2": "18e1c21547f4b955ae8c08ae8460d7bf665ca74ace4af215678008cd764ffd67",
+    "libnss_hesiod.so.2": "e8eaed792623b84bb76a6a9bd5b3e0d4f2ba530e78be67af7532d090fe2b721a",
+    "libpcprofile.so": "47713092a67e7e2663ed7edaa8310c26db84d74bf5473996c76b149db77956e1",
+    "libpthread.so.0": "fbed9505adacada2abb37c6b43be2df6de81e742712c6025694ba48de62c7e78",
+    "libresolv.so.2": "7230adfc1d3676f2485bec78f2d5c916d6becb15bc554ff95901f46800215194",
+    "librt.so.1": "5f20d34fb3bb4d84b4edeb6ca11fa5b48c705207253741619acab7cc758185fb",
+    "libthread_db.so.1": "a11bca0edf692281aeb5f837e5647585fb63ae036f27b6182fa462207b821454",
+    "libutil.so.1": "ee98a316fe33727cf23cc81d3a7f9628350d6ef75e905c7b713e5f5e68e177dc"
+  },
+  "archive_sha256": "4a330bd6b3a5a1e2f2c397c13d113c4b989a941fe59e1a8c8ebd463e0b81c1ec",
+  "source_package": {
+    "name": "glibc",
+    "version": "2.35-0ubuntu3.15",
+    "files": [
+      {
+        "name": "glibc_2.35.orig.tar.xz",
+        "sha256": "5123732f6b67ccd319305efd399971d58592122bcc2a6518a1bd2510dd0cf52e",
+        "bytes": 18165952,
+        "url": "https://archive.ubuntu.com/ubuntu/pool/main/g/glibc/glibc_2.35.orig.tar.xz"
+      },
+      {
+        "name": "glibc_2.35.orig.tar.xz.asc",
+        "sha256": "853aaaf17d7366817e814057a467625ee7c0b26240e8b878db0f33c389c7bcb6",
+        "bytes": 833,
+        "url": "https://archive.ubuntu.com/ubuntu/pool/main/g/glibc/glibc_2.35.orig.tar.xz.asc"
+      },
+      {
+        "name": "glibc_2.35-0ubuntu3.15.debian.tar.xz",
+        "sha256": "ea3f016b1987d995addb1c2b093a8f2679179d9bb3ebb9e2ea086469d56498c5",
+        "bytes": 962196,
+        "url": "https://archive.ubuntu.com/ubuntu/pool/main/g/glibc/glibc_2.35-0ubuntu3.15.debian.tar.xz"
+      },
+      {
+        "name": "glibc_2.35-0ubuntu3.15.dsc",
+        "sha256": "7b3e318ea5ac8b039a0fb5ef2e78b1812346bb753365d6d09622f698427cee56",
+        "bytes": 8888,
+        "url": "https://archive.ubuntu.com/ubuntu/pool/main/g/glibc/glibc_2.35-0ubuntu3.15.dsc"
+      }
+    ]
+  }
+}
