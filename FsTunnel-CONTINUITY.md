@@ -1,8 +1,8 @@
-# FsTunnel continuity — 1.1.55
+# FsTunnel continuity — 1.1.56
 
-Baseline: FsTunnel 1.1.54. Release: 1.1.55.
+Baseline: FsTunnel 1.1.54. Release: 1.1.56.
 
-## 1.1.55 — integrated transport engine v5.0.0
+## 1.1.56 — executable permission recovery
 - Added the user-supplied DaggerConnect v5.0.0 bundle as an internal transport engine, not as a standalone menu.
 - Integrated all 13 installer transport choices into the normal FsTunnel advanced-transport path: TCP, WS, WSS, HTTP, HTTPS, Quantum, Quantum+, TUN, XHTTP, XHTTPS, DC6, Quantum Gaming and Nova.
 - The standard wizard maps Iran to the outbound Client endpoint and Kharej to the listening Server endpoint. Both peers must use matching transport, profile, pair ID and PSK.
@@ -17,3 +17,14 @@ Baseline: FsTunnel 1.1.54. Release: 1.1.55.
 - FsTunnel native core 5.4.1 and its native transport handling.
 - EZTunnel, Pengu, GOST multiplexing and IP Spoof components remain separate engines.
 - Existing unrelated services are not restarted by packaging checks.
+
+
+## 1.1.56 — executable permission recovery
+- Restore executable permissions for the bundled DaggerConnect helper, installer and binary at runtime, including GitHub ZIP downloads that strip mode bits.
+- Validate file presence separately from executable permissions and return a precise error if repair fails.
+- Preserve the existing Iran=client / Kharej=server flow and transport prompts.
+
+## 1.1.56 fixes
+- Automatically restore executable permissions on the DaggerConnect entry helper, installer and bundled binary before launching the engine. This handles GitHub-generated ZIP extraction where executable mode bits may be lost.
+- Check that all three files exist before chmod; report missing files separately from permission-repair failures.
+- Keep the established endpoint mapping: Iran is Client (outbound); Kharej is Server (listener). The second VPS must select Kharej.

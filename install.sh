@@ -1,12 +1,12 @@
 #!/usr/bin/env bash
-# FsTunnel installer 1.1.55; pinned core 5.4.1 + DaggerConnect v5.0.0 transports + IP Spoof
+# FsTunnel installer 1.1.56; pinned core 5.4.1 + DaggerConnect v5.0.0 transports + IP Spoof
 BUNDLE_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd -P)" || exit 1
 OFFLINE_SHA256="e70f4c1612e936108bdb17f0d8515342699242cc977b9037ba4a442f0af477fa"
 [[ "$(uname -s)" == "Linux" && "$(uname -m)" == "x86_64" ]] || { echo "Linux amd64 is required." >&2; exit 1; }
 command -v sha256sum >/dev/null 2>&1 || { echo "sha256sum is required." >&2; exit 1; }
 set -o pipefail
 
-SCRIPT_VERSION="1.1.55"
+SCRIPT_VERSION="1.1.56"
 INSTALL_DIR="/root/fstunnel"          # core + app + legacy compatibility files
 TUNNEL_DATA_DIR="/etc/fstunnel/tunnels"
 TUNNEL_LOG_DIR="/var/log/fstunnel/tunnels"
@@ -569,7 +569,12 @@ ${_fspecs}]
 
 configure_daggerconnect(){
   local side="$1" helper="${BUNDLE_DIR}/engines/daggerconnect/fstunnel-entry.sh" rc action
-  [[ -x "$helper" && -f "${BUNDLE_DIR}/engines/daggerconnect/install.sh" && -f "${BUNDLE_DIR}/engines/daggerconnect/DaggerConnect" ]] || { err "Integrated transport engine is incomplete."; pause; return 1; }
+  local dc_installer="${BUNDLE_DIR}/engines/daggerconnect/install.sh" dc_binary="${BUNDLE_DIR}/engines/daggerconnect/DaggerConnect"
+  # ZIP downloads (notably GitHub-generated source archives) may lose executable bits.
+  # Restore them before checking/launching the bundled transport engine.
+  [[ -f "$helper" && -f "$dc_installer" && -f "$dc_binary" ]] || { err "Integrated transport engine files are missing."; pause; return 1; }
+  chmod 0755 "$helper" "$dc_installer" "$dc_binary" || { err "Could not set executable permissions on the integrated transport engine."; pause; return 1; }
+  [[ -x "$helper" && -x "$dc_binary" ]] || { err "Integrated transport engine is not executable."; pause; return 1; }
   # Iran is the outbound/client endpoint; Kharej is the listening/server endpoint.
   [[ "$side" == "1" ]] && action=client || action=server
   echo
@@ -2527,7 +2532,7 @@ PYGUARD
 import pathlib,sys
 for path in sys.argv[1:]: compile(pathlib.Path(path).read_text(encoding="utf-8"), path, "exec")
 PYEOF
-  [[ -f "$BUNDLE_DIR/tests/test_1_1_43.py" && -f "$BUNDLE_DIR/tests/test_1_1_44.py" && -f "$BUNDLE_DIR/tests/test_1_1_45.py" && -f "$BUNDLE_DIR/tests/test_1_1_46.py" && -f "$BUNDLE_DIR/tests/test_1_1_48.py" && -f "$BUNDLE_DIR/tests/test_1_1_49.py" && -f "$BUNDLE_DIR/tests/test_1_1_50.py" && -f "$BUNDLE_DIR/tests/test_1_1_51.py" && -f "$BUNDLE_DIR/tests/test_1_1_52.py" && -f "$BUNDLE_DIR/tests/test_1_1_53.py" && -f "$BUNDLE_DIR/tests/test_1_1_54.py" && -f "$BUNDLE_DIR/tests/test_1_1_55.py" ]] || { err "local regression tests are missing"; exit 1; }
+  [[ -f "$BUNDLE_DIR/tests/test_1_1_56.py" && -f "$BUNDLE_DIR/tests/test_1_1_43.py" && -f "$BUNDLE_DIR/tests/test_1_1_44.py" && -f "$BUNDLE_DIR/tests/test_1_1_45.py" && -f "$BUNDLE_DIR/tests/test_1_1_46.py" && -f "$BUNDLE_DIR/tests/test_1_1_48.py" && -f "$BUNDLE_DIR/tests/test_1_1_49.py" && -f "$BUNDLE_DIR/tests/test_1_1_50.py" && -f "$BUNDLE_DIR/tests/test_1_1_51.py" && -f "$BUNDLE_DIR/tests/test_1_1_52.py" && -f "$BUNDLE_DIR/tests/test_1_1_53.py" && -f "$BUNDLE_DIR/tests/test_1_1_54.py" && -f "$BUNDLE_DIR/tests/test_1_1_55.py" ]] || { err "local regression tests are missing"; exit 1; }
   python3 "$BUNDLE_DIR/tests/test_1_1_43.py" || { err "1.1.43 regression tests failed"; exit 1; }
   python3 "$BUNDLE_DIR/tests/test_1_1_44.py" || { err "1.1.44 regression tests failed"; exit 1; }
   python3 "$BUNDLE_DIR/tests/test_1_1_45.py" || { err "1.1.45 regression tests failed"; exit 1; }
@@ -2540,6 +2545,7 @@ PYEOF
   python3 "$BUNDLE_DIR/tests/test_1_1_53.py" || { err "1.1.53 regression tests failed"; exit 1; }
   python3 "$BUNDLE_DIR/tests/test_1_1_54.py" || { err "1.1.54 regression tests failed"; exit 1; }
   python3 "$BUNDLE_DIR/tests/test_1_1_55.py" || { err "1.1.55 regression tests failed"; exit 1; }
+  python3 "$BUNDLE_DIR/tests/test_1_1_56.py" || { err "1.1.56 regression tests failed"; exit 1; }
   ok "Package verification passed: FsTunnel ${SCRIPT_VERSION} / DaggerConnect v5.0.0 transports + IP Spoof + native tuning"
   exit 0
 fi
@@ -2604,12 +2610,12 @@ install_ui_launcher(){
     mkdir -p "$app_dir" || return 1
     cp -a "${BUNDLE_DIR}/." "$app_dir/" || return 1
   fi
-  if [[ -e "$launcher" ]] && ! grep -q 'FSTUNNEL_APP_LAUNCHER_1.1.55' "$launcher" 2>/dev/null; then
+  if [[ -e "$launcher" ]] && ! grep -q 'FSTUNNEL_APP_LAUNCHER_1.1.56' "$launcher" 2>/dev/null; then
     cp -a "$launcher" "${launcher}.backup-$(date -u +%Y%m%dT%H%M%SZ)" 2>/dev/null || return 1
   fi
   cat > "${launcher}.new" <<'WRAP'
 #!/bin/sh
-# FSTUNNEL_APP_LAUNCHER_1.1.55
+# FSTUNNEL_APP_LAUNCHER_1.1.56
 exec /bin/bash /root/fstunnel/app/install.sh "$@"
 WRAP
   chmod 755 "${launcher}.new" && mv -f "${launcher}.new" "$launcher" || return 1

@@ -1,5 +1,5 @@
 {
-  "version": "1.1.55",
+  "version": "1.1.56",
   "baseline": "1.1.54",
   "integration": "bundled DaggerConnect v5.0.0 as FsTunnel internal transport engine",
   "transports": ["tcp", "ws", "wss", "http", "https", "quantum", "quantum+", "tun", "xhttp", "xhttps", "dc6", "quantum-gaming", "nova"],
